@@ -16,7 +16,7 @@ const app = express();
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-app.use(cors({ origin: process.env.CLIENT_URL || true, credentials: true }));
+app.use(cors({   origin: "*" }));
 app.use(express.json());
 app.use(morgan("dev"));
 
